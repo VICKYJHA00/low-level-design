@@ -1,5 +1,5 @@
-<<<<<<< HEAD
-# low-level-design
-=======
-# Low Level Design
->>>>>>> 9a0658d7d7da095088f0e134baf185cc0908f01a
+# Low-Level Design
+
+A collection of design-pattern exercises and software design experiments.
+
+This README is being rebuilt to document each example, its trade-offs and how to run it.
