@@ -10,7 +10,7 @@ class Mario implements Character{
     }
 }
 
-abstract class CharacterDecorator implements Character{vdcdc
+abstract class CharacterDecorator implements Character{
     protected Character character;
 
     public CharacterDecorator(Character c){
